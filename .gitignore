@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+*.log
+application-local.properties
